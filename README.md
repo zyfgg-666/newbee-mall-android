@@ -201,21 +201,14 @@ NewBee2/
 
 ## 构建与运行
 
+> ⚠️ 后端地址配置：后端 base URL 配置在 `HttpUtil.java`（`BASE_URL`）和 `ImageUtil.java`（`IMAGE_BASE`）中，目前指向一个局域网地址。运行前必须将它们改成你自己的后端地址，否则应用无法请求数据和加载图片。
+
 ```bash
 # 克隆项目
-git clone git@github.com:zyfgg-666/androidshixunnewbee.git
+git clone git@github.com:zyfgg-666/newbee-mall-android.git
 
 # 用 Android Studio 打开项目目录，Gradle 同步后即可运行
 ```
-
-## 项目文档
-
-| 文档 | 说明 |
-|------|------|
-| `项目答辩材料.txt` | 详细答辩材料，含架构分析、代码解释、设计理由 |
-| `项目代码汇总（按界面整理）.txt` | 按 18 个界面模块整理的完整 Java + XML 代码 |
-| `网络连接与接口通信实现详解.txt` | HttpURLConnection 网络层完整实现原理 |
-| `分类商品API连接实现说明.txt` | 分类页关键词映射方案的实现说明 |
 
 ## 实训任务
 
